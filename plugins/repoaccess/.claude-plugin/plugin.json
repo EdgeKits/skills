@@ -1,6 +1,6 @@
 {
   "name": "repoaccess",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "displayName": "RepoAccess",
   "description": "RepoAccess by EdgeKits: sell access to a private GitHub repo from a self-hosted Cloudflare Worker. The free core covers Stripe and hands you to its setup wizard; RepoAccess Pro adds Paddle, Creem, Gumroad, Razorpay and Telegram Stars.",
   "author": {
