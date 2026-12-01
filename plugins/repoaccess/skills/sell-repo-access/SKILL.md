@@ -66,27 +66,13 @@ Stripe account already exist.
 
 ## 4. Get the code
 
-First choose where the clone goes. The clone creates a `repoaccess-core` folder:
+Send the user to the "Guided setup (recommended)" section of the RepoAccess core README, which shows how to get
+the code and install its dependencies:
+https://github.com/EdgeKits/repoaccess-core#guided-setup-recommended
 
-- If the current folder is empty, or is not a project (no git repository and no project files), clone inside
-  it.
-- Otherwise clone next to the current project, in its parent folder. Never clone inside the user's project.
-
-Tell the user the exact full path of the `repoaccess-core` folder that will be created, as a short question of
-its own, and wait for them to confirm it or give another location. Then offer to run these commands for them,
-or give them the commands to run themselves:
-
-```
-git clone https://github.com/EdgeKits/repoaccess-core.git
-cd repoaccess-core
-npm install
-```
-
-If you run them for the user, check first that your shell runs on the user's own operating system. If it runs
-somewhere else, for example a Linux sandbox or VM while the user is on Windows or macOS, run only the
-`git clone`, then give the user `cd repoaccess-core` and `npm install` to run in their own terminal.
-Dependencies installed from another operating system bring native binaries, such as workerd and esbuild, that
-do not run on theirs.
+Tell them to put the `repoaccess-core` folder next to their current project, in its parent folder, never inside
+the project, and to run those steps in their own terminal, so the installed dependencies match their operating
+system. Do not run them yourself. Wait until the user says the code is in place, then continue with step 5.
 
 ## 5. Hand off to the wizard
 
@@ -104,6 +90,8 @@ the agent read access to the files where the user pastes secret values (`.dev.va
 
 ## Do not
 
+- Do not get the code or install its dependencies yourself, and do not show the commands for it: the core
+  README is where they live.
 - Do not run the setup wizard or `npm run wizard:drive` from this session.
 - Do not create or edit `.dev.vars` or `.dev.vars.production`, and do not ask the user for any secret
   value.
