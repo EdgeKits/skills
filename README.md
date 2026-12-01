@@ -4,7 +4,7 @@ Free agent skills from [EdgeKits](https://edgekits.dev), packaged as Claude plug
 
 | Plugin | What it does | Works in |
 | --- | --- | --- |
-| [`repoaccess`](plugins/repoaccess/) | Sell access to a private GitHub repo with Stripe: gets you to the setup wizard of RepoAccess core, a free, self-hosted Cloudflare Worker. | Claude Code, Cowork, any agent that reads `SKILL.md` |
+| [`repoaccess`](plugins/repoaccess/) | RepoAccess by EdgeKits: sell access to a private GitHub repo from a self-hosted Cloudflare Worker. The free core covers Stripe and hands you to its setup wizard; RepoAccess Pro adds Paddle, Creem, Gumroad, Razorpay and Telegram Stars. | Claude Code, Cowork, any agent that reads `SKILL.md` |
 | [`telegram-bot-security-audit`](plugins/telegram-bot-security-audit/) | Security audit for Telegram bot code: webhook and Mini App authenticity, chat identity, Stars payments, token leaks. The platform-specific holes generic scanners miss. | Claude Code, Cowork, any agent that reads `SKILL.md` |
 | [`project-journal`](plugins/project-journal/) | Persistent project memory: a small markdown journal loads at every session start, every session is captured when it ends, and decisions become ADRs. | Claude Code (its hooks are a Claude Code feature) |
 | [`project-curator`](plugins/project-curator/) | A curator for projects built with a coding agent: verifies the agent's reports against the sources, argues options with you, and writes the relay prompts you hand to the agent. | Claude Cowork |

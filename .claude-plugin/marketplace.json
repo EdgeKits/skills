@@ -9,7 +9,7 @@
     {
       "name": "repoaccess",
       "source": "./plugins/repoaccess",
-      "description": "Sell access to a private GitHub repo with Stripe: gets you to the setup wizard of RepoAccess core, a free, self-hosted Cloudflare Worker."
+      "description": "RepoAccess by EdgeKits: sell access to a private GitHub repo from a self-hosted Cloudflare Worker. The free core covers Stripe and hands you to its setup wizard; RepoAccess Pro adds Paddle, Creem, Gumroad, Razorpay and Telegram Stars."
     },
     {
       "name": "telegram-bot-security-audit",

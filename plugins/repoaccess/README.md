@@ -1,4 +1,4 @@
-# RepoAccess
+# RepoAccess by EdgeKits
 
 A free agent skill for Claude Code, Cursor, OpenCode and any other coding agent that reads `SKILL.md`. Tell your
 agent you want to sell access to a private GitHub repo, and it gets you to the setup wizard of
@@ -29,8 +29,8 @@ The skill explains what RepoAccess core is, checks that you sell with Stripe, he
 repository, and sends you to its `/repoaccess-setup` wizard in a new session. The wizard does the setup.
 The skill itself never touches your secrets and never sets anything up.
 
-Selling with Paddle, Lemon Squeezy, Gumroad, Razorpay or Telegram Stars? Those are in
-[RepoAccess Pro](https://edgekits.dev/en/tools/repoaccess/).
+The free core covers Stripe, Stripe Managed Payments included. Selling with Paddle, Creem, Gumroad, Razorpay or
+Telegram Stars, or does the AGPL not fit your use? That is [RepoAccess Pro](https://edgekits.dev/en/tools/repoaccess/).
 
 ## Privacy
 
